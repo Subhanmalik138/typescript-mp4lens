@@ -1,0 +1,36 @@
+{
+  "name": "typescript-mp4lens",
+  "version": "1.0.0",
+  "description": "Zero-dependency ISO-BMFF (MP4/MOV) inspector and structural auditor CLI: strict box parser, typed metadata decoding, faststart/fragment detection, sample-table cross-checks",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "bin": {
+    "mp4lens": "dist/src/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "start": "node dist/src/cli.js"
+  },
+  "keywords": [
+    "mp4",
+    "iso-bmff",
+    "mov",
+    "video",
+    "faststart",
+    "binary-parser",
+    "cli",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "Subhan Malik",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
